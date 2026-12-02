@@ -2,38 +2,38 @@ const commonResearches = [
     {
       name: 'Comfortable Nests',
       desc: 'Egg Laying Rate +10%',
-      maxLevel: D(50),
-      baseCost: D(0.5)
+      maxLevel: D(200),
+      baseCost: D(0.001)
     },
     {
       name: 'Nutritional Supplements',
       desc: 'Egg Value +25%',
-      maxLevel: D(40),
-      baseCost: D(1.16)
+      maxLevel: D(200),
+      baseCost: D(0.0001)
     },
     {
       name: 'Internal Hatcheries',
       desc: '+8 Chickens/min',
       maxLevel: Decimal.dTen,
-      baseCost: D(1836)
+      baseCost: D(400)
     },
     {
       name: 'Padded Packaging',
       desc: 'Earnings Per Egg +25%',
-      maxLevel: D(30),
-      baseCost: D(454986)
+      maxLevel: D(300),
+      baseCost: D(0.00000001)
     },
     {
       name: 'Bigger Eggs',
       desc: 'Doubles Egg Value',
       maxLevel: Decimal.dOne,
-      baseCost: D(1351894)
+      baseCost: D(600)
     },
     {
       name: 'Internal Hatchery Upgrades',
       desc: '+20 Chickens/min',
       maxLevel: Decimal.dTen,
-      baseCost: D(16029660)
+      baseCost: D(879.50)
     },
     {
       name: 'USDE Prime Certification',
@@ -44,32 +44,32 @@ const commonResearches = [
     {
       name: 'Hen House A/C',
       desc: 'Egg Laying Rate +5%',
-      maxLevel: D(50),
-      baseCost: D(2986194)
+      maxLevel: D(10),
+      baseCost: D(500)
     },
     {
       name: 'Super-Feed™ Diet',
       desc: 'Egg Value +25%',
-      maxLevel: D(35),
-      baseCost: D(530.5e6)
+      maxLevel: D(200),
+      baseCost: D(100)
     },
     {
       name: 'Internal Hatchery Expansion',
       desc: '+40 Chickens/min',
-      maxLevel: D(15),
-      baseCost: D(2.886e12)
+      maxLevel: D(200),
+      baseCost: D(500)
     },
     {
       name: 'Improved Genetics',
       desc: 'Egg Laying Rate & Egg Value + 15%',
-      maxLevel: D(30),
-      baseCost: D(7.488e12)
+      maxLevel: D(200),
+      baseCost: D(100)
     },
     {
       name: 'Shell Fortification',
       desc: 'Egg Value +15%',
-      maxLevel: D(60),
-      baseCost: D(14.738e15)
+      maxLevel: D(200),
+      baseCost: D(700)
     },
     {
       name: 'Even Bigger Eggs',
